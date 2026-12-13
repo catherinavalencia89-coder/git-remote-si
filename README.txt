@@ -16,3 +16,17 @@ FITUR DOKUMENTASI
 
 Versi kedua:
 Penambahan deskripsi dan fitur dokumentasi.
+
+INFORMASI PRAKTIKUM
+
+Mata Kuliah: Komputasi Kolaboratif
+
+Materi:
+Penggunaan Git Lokal.
+
+Tujuan:
+Memahami pengelolaan versi proyek
+menggunakan Git secara lokal.
+
+Versi ketiga:
+Penambahan informasi praktikum.
