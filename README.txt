@@ -44,3 +44,12 @@ Aktivitas:
 
 Status:
 Push pertama berhasil dilakukan.
+
+SIMULASI KOLABORASI TIM
+
+Perubahan ini dilakukan oleh anggota
+tim melalui repository GitHub.
+
+Perubahan akan disinkronisasikan
+ke repository lokal menggunakan
+perintah git pull.
