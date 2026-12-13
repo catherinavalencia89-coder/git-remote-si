@@ -7,3 +7,12 @@ untuk praktikum Komputasi Kolaboratif.
 
 Versi:
 Versi awal
+
+FITUR DOKUMENTASI
+
+1. Deskripsi proyek sistem informasi.
+2. Dokumentasi kebutuhan sistem.
+3. Dokumentasi pengembangan aplikasi.
+
+Versi kedua:
+Penambahan deskripsi dan fitur dokumentasi.
