@@ -30,3 +30,17 @@ menggunakan Git secara lokal.
 
 Versi ketiga:
 Penambahan informasi praktikum.
+
+PRAKTIKUM GIT REMOTE DAN GITHUB
+
+Repository ini telah berhasil
+dihubungkan dengan GitHub.
+
+Aktivitas:
+1. Membuat repository GitHub.
+2. Menghubungkan repository lokal.
+3. Melakukan push pertama.
+4. Melakukan sinkronisasi perubahan.
+
+Status:
+Push pertama berhasil dilakukan.
